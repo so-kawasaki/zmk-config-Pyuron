@@ -21,7 +21,7 @@
 
         left-cursol {
             bindings = <&tog 7>;
-            key-positions = <>;
+            key-positions = <11 12>;
         };
 
         tab {
